@@ -143,4 +143,4 @@ python -m pytest tests/ -v --tb=short -p no:warnings
 - Childs et al. (2003). Exponential algorithmic speedup by a quantum walk. *STOC '03*.
 - Mulken & Blumen (2011). Continuous-time quantum walks. *Phys. Rep.* 502, 37.
 - Gebremedhin et al. (2025). CTQW-based ansätze on neutral atom hardware. *arXiv:2509.00386*.
-- Pasqal (2024). Pulser: An open-source package for the design of pulse sequences in programmable neutral-atom arrays. *Quantum* 6, 629.
+- de Léséleuc, S., et al. (2022). Pulser: An open-source package for the design of pulse sequences in programmable neutral-atom arrays. Quantum, 6, 629.
